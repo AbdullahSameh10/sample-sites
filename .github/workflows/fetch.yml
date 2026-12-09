@@ -1,0 +1,28 @@
+name: fetch-assets
+on:
+  push:
+    paths: ['*/assets.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the listed CC0 photos
+        run: |
+          for list in */assets.txt; do
+            dir=$(dirname "$list"); mkdir -p "$dir/assets"
+            while read -r url dest; do
+              [ -z "$url" ] && continue
+              case "$url" in \#*) continue;; esac
+              [ -f "$dir/$dest" ] || curl -fsSL "$url" -o "$dir/$dest"
+            done < "$list"
+          done
+      - name: Commit
+        run: |
+          git config user.name assets-bot
+          git config user.email assets-bot@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || git commit -m "Add photo assets"
+          git push
