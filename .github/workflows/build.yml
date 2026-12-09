@@ -1,0 +1,37 @@
+name: build-images
+on:
+  push:
+    paths: ['*/build.txt']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Build web images
+        run: |
+          python - <<'PY'
+          import glob, os
+          from PIL import Image
+          for flag in glob.glob('*/build.txt'):
+              d = os.path.dirname(flag)
+              os.makedirs(d + '/img', exist_ok=True)
+              for src in sorted(glob.glob(d + '/assets/*.jpg')):
+                  n = os.path.basename(src)[:-4]
+                  im = Image.open(src).convert('RGB')
+                  widths = [800] if n != '01' else [1600, 900, 800]
+                  for w in widths:
+                      if im.width < w:
+                          continue
+                      out = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+                      out.save('%s/img/%s-%d.webp' % (d, n, w), 'WEBP', quality=78, method=6)
+          PY
+      - name: Commit
+        run: |
+          git config user.name assets-bot
+          git config user.email assets-bot@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || git commit -m "Build optimised images"
+          git push
