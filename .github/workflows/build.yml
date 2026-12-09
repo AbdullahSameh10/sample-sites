@@ -17,11 +17,12 @@ jobs:
           from PIL import Image
           for flag in glob.glob('*/build.txt'):
               d = os.path.dirname(flag)
+              hero = open(flag).read().strip()
               os.makedirs(d + '/img', exist_ok=True)
               for src in sorted(glob.glob(d + '/assets/*.jpg')):
                   n = os.path.basename(src)[:-4]
                   im = Image.open(src).convert('RGB')
-                  widths = [800] if n != '01' else [1600, 900, 800]
+                  widths = [1600, 900, 800] if n == hero else [800]
                   for w in widths:
                       if im.width < w:
                           continue
