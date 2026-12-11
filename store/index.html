@@ -3,102 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>حبّة وكوب — قهوة محمصة وأكواب سيراميك (صفحة نموذجية)</title>
-<meta name="description" content="صفحة نموذجية لمتجر قهوة محمصة وأكواب سيراميك: منتجات وأسعار وخيارات وبيانات توصيل.">
+<title>حبّة وكوب — قهوة محمصة وأكواب سيراميك</title>
+<meta name="description" content="بن محمص وأكواب سيراميك: منتجات وأسعار وخيارات توصيل داخل الإسكندرية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700;800&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#2B1B10;--bg:#FBF6EE;--acc:#6B3F22;--mut:#5B5750}
+:root{--ink:#2B1B10;--bg:#FBF6EE;--acc:#6B3F22;--clay:#C4703F;--mut:#6E6157;--line:#E7DCCB;--card:#fff}
 html{background:var(--bg)}
-body{font-family:Almarai,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.7}
-h1,h2,h3{font-family:Amiri,Almarai,serif;font-weight:700;line-height:1.25}
+body{font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.65}
+h1,h2,h3{font-weight:800;line-height:1.2}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;height:auto}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-.hdr{background:var(--bg);border-bottom:1px solid #E3DDD0;position:sticky;top:0;z-index:5}
-.bar{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:32px}
-.logo{font-family:Amiri,serif;font-size:28px;font-weight:700;color:var(--acc)}
-nav{display:flex;gap:22px;font-size:15px}
-.note{background:#F1E7C8;color:#3D3416;font-size:14px;text-align:center;padding:9px 16px}
-.hero{position:relative;height:560px;background:#222;overflow:hidden}
-.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(10,10,10,.7),rgba(10,10,10,.15))}
-.herotext{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;color:#fff;gap:14px}
-.eyebrow{font-size:15px;letter-spacing:.02em;opacity:.95}
-h1{font-size:58px;color:#fff}
-.sub{max-width:520px;font-size:19px}
-.acts{display:flex;gap:12px;margin-top:8px}
-.btn{background:var(--acc);color:#fff;padding:12px 24px;border-radius:6px;font-weight:700}
-.btn.ghost{background:transparent;border:1px solid #fff}
-.sec{padding:64px 0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+
+/* ticker */
+.ticker{background:var(--ink);color:#F3E3CE;font-size:13px}
+.ticker .in{height:36px;display:flex;align-items:center;justify-content:center;gap:14px;letter-spacing:.02em}
+.ticker .dot{width:4px;height:4px;border-radius:50%;background:var(--clay)}
+
+/* header */
+.hdr{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.bar{height:74px;display:flex;align-items:center;gap:26px}
+.logo{font-family:Amiri,serif;font-size:27px;font-weight:700;color:var(--acc);white-space:nowrap}
+.logo i{font-family:Tajawal,sans-serif;font-style:normal;font-size:11px;font-weight:500;letter-spacing:.16em;color:var(--mut);display:block;margin-top:-6px}
+.search{flex:1;max-width:420px;margin-inline-start:14px;position:relative}
+.search input{width:100%;height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:0 44px 0 18px;font-family:inherit;font-size:14.5px;color:var(--ink)}
+.search input::placeholder{color:#9C8E80}
+.search:after{content:"⌕";position:absolute;top:0;right:16px;height:44px;line-height:42px;font-size:20px;color:var(--acc)}
+.hacts{display:flex;align-items:center;gap:12px;margin-inline-start:auto}
+.hlink{font-size:14.5px;font-weight:700;color:#4A3628}
+.cart{display:flex;align-items:center;gap:9px;border:1px solid var(--ink);border-radius:999px;padding:9px 18px;font-size:14px;font-weight:700}
+.cart b{background:var(--acc);color:#fff;font-size:12px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center}
+
+/* hero */
+.hero{padding:38px 0 56px}
+.hgrid{display:grid;grid-template-columns:0.78fr 1.22fr;gap:44px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.14em;color:var(--clay);font-weight:700;margin-bottom:14px}
+h1{font-size:46px;letter-spacing:-.01em;margin-bottom:16px}
+.sub{font-size:17px;color:#4C3D31;max-width:34ch;margin-bottom:24px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:14px 30px;border-radius:999px;font-weight:700;font-size:15px;box-shadow:0 14px 26px -16px rgba(107,63,34,.9)}
+.btn:hover{background:#55301A}
+.tags{display:flex;gap:8px;margin-top:26px;flex-wrap:wrap}
+.tags span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;color:#5C4A3C}
+.mini{display:flex;gap:22px;margin-top:22px;font-size:13px;color:var(--mut)}
+.mini b{display:block;font-size:15px;color:var(--ink);font-weight:700}
+
+/* product grid */
+.panel{background:#F3E9DA;border:1px solid var(--line);border-radius:22px;padding:22px}
+.phead{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.phead h2{font-size:17px;font-weight:800}
+.phead a{font-size:13px;font-weight:700;color:var(--acc);border-bottom:1px solid rgba(107,63,34,.4);padding-bottom:1px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.p{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid #EFE4D2}
+.p img{display:block;width:100%;height:132px;object-fit:cover}
+.p .pt{padding:11px 14px 13px;display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.p .nm{font-size:13.5px;font-weight:700;line-height:1.4}
+.p .pr{font-size:14px;font-weight:800;color:var(--clay);white-space:nowrap}
+
+/* sections */
+.sec{padding:66px 0}
 .sechead{margin-bottom:28px}
-.sechead h2,.sechead h3{font-size:36px}
-.sechead p{color:var(--mut);margin-top:6px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:28px}
-.card{background:#fff;border:1px solid #E3DDD0;border-radius:8px;padding:20px}
-.card b{display:block;font-size:24px;color:var(--acc)}
-.card span{color:var(--mut);font-size:14px}
-.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 28px;margin-bottom:20px}
-.dl div{display:flex;justify-content:space-between;border-bottom:1px solid #E3DDD0;padding:8px 0}
-.dl span{color:var(--mut)}
-.tbl{width:100%;border-collapse:collapse;margin-bottom:20px;background:#fff;border:1px solid #E3DDD0}
-.tbl th,.tbl td{padding:12px 16px;text-align:right;border-bottom:1px solid #E3DDD0}
-.tbl th{background:#EEE9DC}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-figure{margin:0;background:#fff;border:1px solid #E3DDD0;border-radius:8px;overflow:hidden}
+.sechead h2{font-size:34px}
+.sechead p{color:var(--mut);margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.card b{display:block;font-size:18px;font-weight:800;color:var(--acc);margin-bottom:2px}
+.card span{color:var(--mut);font-size:13.5px}
+.lede{max-width:70ch;color:#4C3D31}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;height:auto}
-figcaption{padding:12px 16px}
-figcaption b{display:block}
-figcaption .pr{color:var(--acc);font-weight:700}
-figcaption .vr{color:var(--mut);font-size:14px}
-.banner{margin-top:28px;border-radius:8px;overflow:hidden}
+figcaption{padding:13px 16px}
+figcaption b{display:block;font-size:15px}
+figcaption .pr{color:var(--clay);font-weight:800;font-size:15px}
+figcaption .vr{color:var(--mut);font-size:13px}
+.banner{margin-top:20px;border-radius:14px;overflow:hidden}
 .banner img{display:block;width:100%}
-.mapbox{border:1px solid #E3DDD0;border-radius:8px;overflow:hidden;background:#fff}
-.mapbox iframe{display:block;width:100%;height:340px;border:0}
-.contact{background:var(--ink);color:#fff;padding:56px 0}
-.contact h2,.contact h3{font-size:32px;margin-bottom:8px}
-.ftr{padding:22px 0;font-size:14px;color:var(--mut)}
+.mapbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.mapbox iframe{display:block;width:100%;height:330px;border:0}
+
+/* order */
+.order{background:var(--acc);color:#FDF6EC;padding:62px 0}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.order h2{font-size:34px;margin-bottom:10px;color:#fff}
+.order p{color:#EEDCC7;max-width:42ch}
+.oform{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.oform input{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:14px 16px;color:#fff;font-family:inherit;font-size:15px}
+.oform input::placeholder{color:#E4CBB2}
+.oform button{grid-column:span 2;background:#FBF6EE;color:var(--acc);border:0;border-radius:10px;padding:15px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer}
+
+.ftr{padding:26px 0;font-size:13.5px;color:var(--mut);border-top:1px solid var(--line)}
 .ftin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){h1{font-size:38px}.sub{font-size:16px}.hero{height:480px}nav{display:none}.wrap{padding:0 18px}.sec{padding:44px 0}}
+
+@media(max-width:960px){
+ .hgrid{grid-template-columns:1fr;gap:30px}
+ .search{display:none}
+ h1{font-size:36px}
+ .ogrid{grid-template-columns:1fr}
+}
+@media(max-width:700px){.wrap{padding:0 20px}.sec{padding:46px 0}.hlink{display:none}.pgrid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 
+<div class="ticker"><div class="wrap in"><span>توصيل داخل الإسكندرية خلال 1–3 أيام</span><span class="dot"></span><span>الدفع عند الاستلام</span><span class="dot"></span><span>تحميص طازج كل أسبوع</span></div></div>
+
 <header class="hdr">
   <div class="wrap bar">
-    <div class="brand">
-      <span class="logo">حبّة وكوب</span>
-      <nav><a href="#photos">المنتجات</a><a href="#info">التوصيل</a><a href="#map">الموقع</a><a href="#contact">الطلب</a></nav>
+    <a class="logo" href="#">حبّة وكوب<i>COFFEE &amp; CERAMICS</i></a>
+    <div class="search"><input type="search" placeholder="ابحث عن بن أو كوب" aria-label="ابحث عن منتج"></div>
+    <div class="hacts">
+      <a class="hlink" href="#info">التوصيل</a>
+      <a class="hlink" href="#contact">تواصل</a>
+      <a class="cart" href="#photos">السلة <b>2</b></a>
     </div>
   </div>
 </header>
-<div class="note">صفحة نموذجية: الأسماء والأسعار والمواعيد للتوضيح فقط، ولا تخص نشاطًا حقيقيًا.</div>
 
 <main>
 <section class="hero">
-  <img class="heroimg" src="img/02-1600.webp" srcset="img/02-900.webp 900w, img/02-1600.webp 1600w" sizes="100vw" width="1600" height="1200" fetchpriority="high" decoding="async" alt="حبوب بن محمصة داكنة">
-  <div class="herotext wrap">
-    <p class="eyebrow">متجر تجريبي · الإسكندرية</p>
-    <h1>قهوة محمصة<br>وأكواب سيراميك</h1>
-    <p class="sub">بن محمص بدرجات مختلفة، وأكواب وأطباق لشرب القهوة في البيت.</p>
-    <div class="acts">
-      <a class="btn" href="#photos">المنتجات</a>
-      <a class="btn ghost" href="#info">التوصيل</a>
+  <div class="wrap hgrid">
+    <div class="htext">
+      <p class="eyebrow">تحميص أسبوعي</p>
+      <h1>قهوة محمصة<br>وأكواب سيراميك</h1>
+      <p class="sub">بن محمص بدرجات مختلفة، وأكواب وأطباق لشرب القهوة في البيت.</p>
+      <a class="btn" href="#photos">تسوق المنتجات</a>
+      <div class="tags"><span>بن برازيلي</span><span>أكواب يدوية</span><span>أدوات تحضير</span></div>
+      <div class="mini">
+        <div><b>1–3 أيام</b>مدة التوصيل</div>
+        <div><b>عند الاستلام</b>طريقة الدفع</div>
+        <div><b>7 أيام</b>الاستبدال</div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="phead"><h2>الأكثر طلبًا</h2><a href="#photos">كل المنتجات</a></div>
+      <div class="pgrid">
+        <a class="p" href="#photos"><img src="img/01-800.webp" width="800" height="1067" fetchpriority="high" decoding="async" alt="علبة خشب مليئة بحبوب البن"><span class="pt"><span class="nm">بن برازيلي وسط التحميص</span><span class="pr">180 ج.م</span></span></a>
+        <a class="p" href="#photos"><img src="img/03-800.webp" width="800" height="600" fetchpriority="high" decoding="async" alt="مج سيراميك أزرق بنقش شبكي"><span class="pt"><span class="nm">مج سيراميك أزرق فاتح</span><span class="pr">220 ج.م</span></span></a>
+        <a class="p" href="#photos"><img src="img/05-800.webp" width="800" height="1067" fetchpriority="high" decoding="async" alt="أربعة أكواب سيراميك صفراء متراصة"><span class="pt"><span class="nm">طقم 4 أكواب صفراء</span><span class="pr">350 ج.م</span></span></a>
+        <a class="p" href="#photos"><img src="img/06-800.webp" width="800" height="1067" fetchpriority="high" decoding="async" alt="برطمان زجاج بغطاء خشبي بجانب كوب قهوة"><span class="pt"><span class="nm">برطمان تخزين بغطاء خشب</span><span class="pr">140 ج.م</span></span></a>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="sec wrap" id="info">
-  <div class="sechead"><h2>التوصيل</h2></div>
-  <div class="cards"><div class="card"><b>داخل الإسكندرية</b><span>نطاق التوصيل</span></div><div class="card"><b>1-3 أيام</b><span>مدة التوصيل (تجريبية)</span></div><div class="card"><b>عند الاستلام</b><span>طريقة الدفع (تجريبية)</span></div><div class="card"><b>7 أيام</b><span>الاستبدال (تجريبي)</span></div></div>
-  <p>هذه بيانات توضيحية. في المتجر الفعلي تُكتب هنا تكلفة التوصيل والمناطق وسياسة الاستبدال كما يحددها صاحب المتجر.</p>
+  <div class="sechead"><h2>التوصيل والدفع</h2><p>كل الطلبات تُجهز بعد التحميص وتُسلَّم داخل الإسكندرية.</p></div>
+  <div class="cards"><div class="card"><b>داخل الإسكندرية</b><span>نطاق التوصيل</span></div><div class="card"><b>1-3 أيام</b><span>مدة التوصيل</span></div><div class="card"><b>عند الاستلام</b><span>طريقة الدفع</span></div><div class="card"><b>7 أيام</b><span>الاستبدال</span></div></div>
+  <p class="lede">التحميص يتم أسبوعيًا، والطلبات تُجهز خلال يوم من الطلب. التوصيل داخل الإسكندرية، والدفع عند الاستلام، والاستبدال متاح خلال سبعة أيام من الاستلام للمنتجات غير المفتوحة.</p>
 </section>
 
 <section class="sec wrap" id="photos">
-  <div class="sechead"><h2>المنتجات</h2><p>الأسعار بالجنيه المصري، وهي أسعار تجريبية.</p></div>
+  <div class="sechead"><h2>المنتجات</h2><p>الأسعار بالجنيه المصري.</p></div>
   <div class="grid">
     <figure><img src="img/01-800.webp" width="800" height="1067" loading="lazy" decoding="async" alt="علبة خشب مليئة بحبوب البن"><figcaption><b>بن برازيلي وسط التحميص</b><span class="pr">180 ج.م</span><div class="vr">الحجم: 250 جم · 500 جم · 1 كجم</div></figcaption></figure>
     <figure><img src="img/03-800.webp" width="800" height="600" loading="lazy" decoding="async" alt="مج سيراميك أزرق بنقش شبكي"><figcaption><b>مج سيراميك أزرق فاتح</b><span class="pr">220 ج.م</span><div class="vr">السعة: 250 مل · 350 مل</div></figcaption></figure>
@@ -111,21 +169,28 @@ figcaption .vr{color:var(--mut);font-size:14px}
 </section>
 
 <section class="sec wrap" id="map">
-  <div class="sechead"><h2>منطقة التوصيل</h2><p>الخريطة تعرض المدينة فقط. لا يوجد عنوان محدد في هذه الصفحة النموذجية.</p></div>
+  <div class="sechead"><h2>منطقة التوصيل</h2><p>التوصيل داخل نطاق الإسكندرية، والعنوان التفصيلي يُحدد عند الطلب.</p></div>
   <div class="mapbox"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=29.80%2C31.10%2C30.05%2C31.30&layer=mapnik" title="خريطة المدينة" loading="lazy"></iframe></div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>الطلب</h2>
-    <p>في المتجر الفعلي يظهر هنا زر إضافة إلى السلة ووسيلة تواصل. هذه الصفحة نموذجية ولا يمكن الطلب منها.</p>
+<section class="order" id="contact">
+  <div class="wrap ogrid">
+    <div>
+      <h2>اطلب أو اسأل عن منتج</h2>
+      <p>اترك اسمك ورقمك والمنتج اللي مهتم بيه، ونرجع لك بتفاصيل الطلب والتوصيل.</p>
+    </div>
+    <form class="oform">
+      <input type="text" placeholder="الاسم" aria-label="الاسم">
+      <input type="tel" placeholder="رقم الموبايل" aria-label="رقم الموبايل">
+      <button type="button">أرسل الطلب</button>
+    </form>
   </div>
 </section>
 </main>
 
 <footer class="ftr">
   <div class="wrap ftin">
-    <span>حبّة وكوب · صفحة نموذجية</span>
+    <span>حبّة وكوب · الإسكندرية</span>
     <span>الصور من مكتبة صور ووردبريس بترخيص CC0، والتفاصيل في ملف CREDITS.md</span>
   </div>
 </footer>

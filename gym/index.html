@@ -3,102 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>نبض — نادي لياقة بدنية بحمام سباحة (صفحة نموذجية)</title>
-<meta name="description" content="صفحة نموذجية لنادي لياقة بدنية: قاعة أجهزة، حمام سباحة، مضمار جري وجدول حصص.">
+<title>نبض — نادي لياقة بدنية بحمام سباحة</title>
+<meta name="description" content="نادي لياقة بدنية في الإسكندرية: قاعة أجهزة، حمام سباحة، مضمار جري وجدول حصص يومي.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#1B1F1E;--bg:#F3F5F4;--acc:#C2410C;--mut:#5B5750}
+:root{--ink:#0E1110;--bg:#F3F5F3;--acc:#FF6B2C;--acc2:#C2410C;--mut:#5F6462;--line:#DDE2DF}
 html{background:var(--bg)}
-body{font-family:Almarai,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.7}
-h1,h2,h3{font-family:Amiri,Almarai,serif;font-weight:700;line-height:1.25}
+body{font-family:Cairo,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.65}
+h1,h2,h3{font-weight:900;line-height:1.1;letter-spacing:-.01em}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;height:auto}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-.hdr{background:var(--bg);border-bottom:1px solid #E3DDD0;position:sticky;top:0;z-index:5}
-.bar{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:32px}
-.logo{font-family:Amiri,serif;font-size:28px;font-weight:700;color:var(--acc)}
-nav{display:flex;gap:22px;font-size:15px}
-.note{background:#F1E7C8;color:#3D3416;font-size:14px;text-align:center;padding:9px 16px}
-.hero{position:relative;height:560px;background:#222;overflow:hidden}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+
+/* hero */
+.hero{position:relative;height:664px;background:#0B0D0C;overflow:hidden}
 .heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(10,10,10,.7),rgba(10,10,10,.15))}
-.herotext{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;color:#fff;gap:14px}
-.eyebrow{font-size:15px;letter-spacing:.02em;opacity:.95}
-h1{font-size:58px;color:#fff}
-.sub{max-width:520px;font-size:19px}
-.acts{display:flex;gap:12px;margin-top:8px}
-.btn{background:var(--acc);color:#fff;padding:12px 24px;border-radius:6px;font-weight:700}
-.btn.ghost{background:transparent;border:1px solid #fff}
-.sec{padding:64px 0}
-.sechead{margin-bottom:28px}
-.sechead h2,.sechead h3{font-size:36px}
-.sechead p{color:var(--mut);margin-top:6px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:28px}
-.card{background:#fff;border:1px solid #E3DDD0;border-radius:8px;padding:20px}
-.card b{display:block;font-size:24px;color:var(--acc)}
-.card span{color:var(--mut);font-size:14px}
-.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 28px;margin-bottom:20px}
-.dl div{display:flex;justify-content:space-between;border-bottom:1px solid #E3DDD0;padding:8px 0}
-.dl span{color:var(--mut)}
-.tbl{width:100%;border-collapse:collapse;margin-bottom:20px;background:#fff;border:1px solid #E3DDD0}
-.tbl th,.tbl td{padding:12px 16px;text-align:right;border-bottom:1px solid #E3DDD0}
-.tbl th{background:#EEE9DC}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-figure{margin:0;background:#fff;border:1px solid #E3DDD0;border-radius:8px;overflow:hidden}
+.veil{position:absolute;inset:0;background:
+  radial-gradient(120% 90% at 50% 20%,rgba(6,8,7,.35) 0%,rgba(6,8,7,.82) 62%,rgba(6,8,7,.95) 100%),
+  linear-gradient(to top,rgba(6,8,7,.96) 0%,rgba(6,8,7,.1) 55%)}
+
+.hdr{position:absolute;top:0;left:0;right:0;z-index:4}
+.bar{height:92px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(255,255,255,.14)}
+.logo{font-size:26px;font-weight:900;color:#fff;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.logo:after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+nav{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:rgba(255,255,255,.82)}
+nav a:hover{color:#fff}
+.navcta{background:var(--acc);color:#0E1110;font-weight:700;font-size:14px;padding:11px 22px;border-radius:999px}
+
+.heroin{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 32px 150px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.16em;color:#FFB997;margin-bottom:20px}
+.eyebrow:before,.eyebrow:after{content:"";width:26px;height:1px;background:rgba(255,107,44,.7)}
+h1{font-size:76px;color:#fff;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--acc)}
+.sub{font-size:17.5px;color:rgba(255,255,255,.76);max-width:52ch;margin-bottom:30px}
+.acts{display:flex;gap:14px;align-items:center}
+.btn{background:var(--acc);color:#12100E;font-weight:700;font-size:15px;padding:15px 30px;border-radius:999px;box-shadow:0 18px 34px -18px rgba(255,107,44,.9)}
+.btn:hover{background:#FF7E48}
+.ghost{border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:600;font-size:15px;padding:14px 28px;border-radius:999px}
+.ghost:hover{background:rgba(255,255,255,.1)}
+
+.stats{position:absolute;left:0;right:0;bottom:0;z-index:3;background:rgba(9,11,10,.72);border-top:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px)}
+.sb{display:grid;grid-template-columns:repeat(4,1fr)}
+.sb div{padding:20px 0;border-inline-start:1px solid rgba(255,255,255,.1)}
+.sb div:first-child{border-inline-start:0}
+.sb b{display:block;font-size:17px;font-weight:900;color:#fff}
+.sb span{font-size:13px;color:rgba(255,255,255,.6)}
+
+/* sections */
+.sec{padding:70px 0}
+.sechead{margin-bottom:30px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sechead h2{font-size:38px}
+.sechead p{color:var(--mut);margin-top:6px;max-width:56ch}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.16em;color:var(--acc2);margin-bottom:10px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.tbl th,.tbl td{padding:16px 20px;text-align:right;border-bottom:1px solid var(--line);font-size:15px}
+.tbl th{background:#0E1110;color:#fff;font-size:13px;letter-spacing:.08em;font-weight:700}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:700}
+.note{color:var(--mut);font-size:14.5px;margin-top:14px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;height:auto}
-figcaption{padding:12px 16px}
-figcaption b{display:block}
-figcaption .pr{color:var(--acc);font-weight:700}
-figcaption .vr{color:var(--mut);font-size:14px}
-.banner{margin-top:28px;border-radius:8px;overflow:hidden}
-.banner img{display:block;width:100%}
-.mapbox{border:1px solid #E3DDD0;border-radius:8px;overflow:hidden;background:#fff}
-.mapbox iframe{display:block;width:100%;height:340px;border:0}
-.contact{background:var(--ink);color:#fff;padding:56px 0}
-.contact h2,.contact h3{font-size:32px;margin-bottom:8px}
-.ftr{padding:22px 0;font-size:14px;color:var(--mut)}
+figcaption{padding:14px 18px;font-weight:700;font-size:15px}
+.mapbox{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.mapbox iframe{display:block;width:100%;height:330px;border:0}
+
+.join{background:var(--ink);color:#fff;padding:66px 0}
+.jgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.join h2{font-size:36px;margin-bottom:12px}
+.join p{color:rgba(255,255,255,.68);max-width:44ch}
+.jform{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.jform input{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:15px 16px;color:#fff;font-family:inherit;font-size:15px}
+.jform input::placeholder{color:rgba(255,255,255,.45)}
+.jform button{grid-column:span 2;background:var(--acc);color:#12100E;border:0;border-radius:10px;padding:16px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+
+.ftr{padding:26px 0;font-size:13.5px;color:var(--mut);background:var(--bg);border-top:1px solid var(--line)}
 .ftin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){h1{font-size:38px}.sub{font-size:16px}.hero{height:480px}nav{display:none}.wrap{padding:0 18px}.sec{padding:44px 0}}
+
+@media(max-width:960px){
+ h1{font-size:50px}
+ .hero{height:auto;min-height:620px}
+ .heroin{padding:120px 24px 40px}
+ .stats{position:static;margin-top:36px}
+ .sb{grid-template-columns:1fr 1fr}
+ .jgrid{grid-template-columns:1fr}
+}
+@media(max-width:700px){nav{display:none}.wrap{padding:0 20px}h1{font-size:38px}.sec{padding:48px 0}}
 </style>
 </head>
 <body>
 
-<header class="hdr">
-  <div class="wrap bar">
-    <div class="brand">
-      <span class="logo">نبض</span>
-      <nav><a href="#info">الجدول</a><a href="#photos">الصور</a><a href="#map">الموقع</a><a href="#contact">الحجز</a></nav>
-    </div>
-  </div>
-</header>
-<div class="note">صفحة نموذجية: الأسماء والأسعار والمواعيد للتوضيح فقط، ولا تخص نشاطًا حقيقيًا.</div>
-
-<main>
 <section class="hero">
   <img class="heroimg" src="img/04-1600.webp" srcset="img/04-900.webp 900w, img/04-1600.webp 1600w" sizes="100vw" width="1600" height="1066" fetchpriority="high" decoding="async" alt="حمام سباحة مكشوف بحارات وكراسي على الجانب">
-  <div class="herotext wrap">
-    <p class="eyebrow">نادٍ تجريبي · الإسكندرية</p>
-    <h1>نادي لياقة بدنية<br>أجهزة وسباحة وجري</h1>
-    <p class="sub">قاعة أجهزة، حمام سباحة، وتمارين في الهواء الطلق.</p>
+  <div class="veil"></div>
+
+  <header class="hdr">
+    <div class="wrap bar">
+      <a class="logo" href="#">نبض</a>
+      <nav><a href="#info">الجدول</a><a href="#photos">المرافق</a><a href="#map">الموقع</a><a href="#contact">الحجز</a></nav>
+      <a class="navcta" href="#contact">احجز حصة</a>
+    </div>
+  </header>
+
+  <div class="wrap heroin">
+    <p class="eyebrow">نادي لياقة بدنية · الإسكندرية</p>
+    <h1>أجهزة وسباحة <em>وجري</em></h1>
+    <p class="sub">قاعة أجهزة، حمام سباحة مكشوف، ومضمار جري. حصص يومية من 6 مساءً حتى 9.</p>
     <div class="acts">
-      <a class="btn" href="#info">الجدول</a>
-      <a class="btn ghost" href="#photos">الصور</a>
+      <a class="btn" href="#contact">احجز حصة تجريبية</a>
+      <a class="ghost" href="#info">شوف الجدول</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="wrap sb">
+      <div><b>قاعة أجهزة</b><span>كابلات وأوزان حرة</span></div>
+      <div><b>حمام سباحة</b><span>مكشوف · 25 متر</span></div>
+      <div><b>مضمار جري</b><span>400 متر</span></div>
+      <div><b>حصص يومية</b><span>6 م – 9 م</span></div>
     </div>
   </div>
 </section>
 
+<main>
 <section class="sec wrap" id="info">
-  <div class="sechead"><h2>جدول الحصص</h2></div>
+  <div class="sechead"><div><p class="kicker">الجدول</p><h2>جدول الحصص</h2><p>الحصص تُقام في القاعة الرئيسية، والحضور بأسبقية التسجيل.</p></div></div>
   <table class="tbl"><thead><tr><th>الأيام</th><th>الوقت</th><th>الحصة</th></tr></thead><tbody><tr><td>السبت · الاثنين · الأربعاء</td><td>6:00 م</td><td>تمارين الأوزان للمبتدئين</td></tr><tr><td>الأحد · الثلاثاء · الخميس</td><td>7:00 م</td><td>كارديو وجري</td></tr><tr><td>الجمعة</td><td>5:00 م</td><td>سباحة حرة</td></tr></tbody></table>
-  <p>الجدول للتوضيح فقط. في النادي الفعلي يُنشر هنا الجدول المعتمد.</p>
+  <p class="note">مواعيد الحصص ثابتة أسبوعيًا، وأي تغيير يُعلن في النادي قبل موعده.</p>
 </section>
 
 <section class="sec wrap" id="photos">
-  <div class="sechead"><h2>المرافق</h2></div>
+  <div class="sechead"><div><p class="kicker">المرافق</p><h2>المرافق</h2></div></div>
   <div class="grid">
     <figure><img src="img/01-800.webp" width="800" height="1067" loading="lazy" decoding="async" alt="جهاز كابلات بين عمودين في قاعة مضيئة"><figcaption>الكابلات والأوزان</figcaption></figure>
     <figure><img src="img/02-800.webp" width="800" height="1067" loading="lazy" decoding="async" alt="جهاز سميث وأوزان في قاعة بنوافذ زجاجية"><figcaption>جهاز سميث</figcaption></figure>
@@ -111,21 +150,28 @@ figcaption .vr{color:var(--mut);font-size:14px}
 </section>
 
 <section class="sec wrap" id="map">
-  <div class="sechead"><h2>الموقع</h2><p>الخريطة تعرض المدينة فقط. لا يوجد عنوان محدد في هذه الصفحة النموذجية.</p></div>
+  <div class="sechead"><div><p class="kicker">الموقع</p><h2>الموقع</h2><p>النادي داخل نطاق الإسكندرية، والعنوان التفصيلي يُرسل مع تأكيد الحجز.</p></div></div>
   <div class="mapbox"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=29.80%2C31.10%2C30.05%2C31.30&layer=mapnik" title="خريطة المدينة" loading="lazy"></iframe></div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>الحجز</h2>
-    <p>في النادي الفعلي يظهر هنا زر حجز الحصة ووسيلة تواصل. هذه الصفحة نموذجية ولا تتضمن وسيلة حجز.</p>
+<section class="join" id="contact">
+  <div class="wrap jgrid">
+    <div>
+      <h2>احجز حصتك التجريبية</h2>
+      <p>اترك اسمك ورقمك والحصة اللي تناسبك، ونأكد لك الموعد.</p>
+    </div>
+    <form class="jform">
+      <input type="text" placeholder="الاسم" aria-label="الاسم">
+      <input type="tel" placeholder="رقم الموبايل" aria-label="رقم الموبايل">
+      <button type="button">احجز الحصة</button>
+    </form>
   </div>
 </section>
 </main>
 
 <footer class="ftr">
   <div class="wrap ftin">
-    <span>نبض · صفحة نموذجية</span>
+    <span>نبض · الإسكندرية</span>
     <span>الصور من مكتبة صور ووردبريس بترخيص CC0، والتفاصيل في ملف CREDITS.md</span>
   </div>
 </footer>
